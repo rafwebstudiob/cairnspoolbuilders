@@ -19,8 +19,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://cairnspoolbuilders.com.au/img/hero.jpg">
 <script>document.documentElement.classList.add('js')</script>
-<link rel="preload" as="image" href="img/hero-mobile.jpg" media="(max-width: 700px)" fetchpriority="high">
-<link rel="preload" as="image" href="img/hero.jpg" media="(min-width: 701px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="img/hero-mobile.webp" media="(max-width: 700px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="img/hero.webp" media="(min-width: 701px)" fetchpriority="high">
 <link rel="stylesheet" href="styles.css">
 <!-- GA4 Measurement ID G-L55SQJMELG -->
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-L55SQJMELG');(function(){var d=false;function l(){if(d)return;d=true;var s=document.createElement('script');s.async=true;s.fetchPriority='low';s.src='https://www.googletagmanager.com/gtag/js?id=G-L55SQJMELG';document.head.appendChild(s);}['pointerdown','keydown','touchstart','submit'].forEach(function(e){document.addEventListener(e,l,{once:true,capture:true,passive:true});});window.addEventListener('load',function(){setTimeout(l,1000);},{once:true});})();</script>
@@ -316,7 +316,9 @@
 <main id="main">
 <section class="hero" aria-labelledby="h1">
   <picture class="hero-bg">
-    <source media="(max-width: 700px)" srcset="img/hero-mobile.jpg" width="684" height="720">
+    <source media="(max-width: 700px)" type="image/webp" srcset="img/hero-mobile.webp" width="684" height="720">
+    <source type="image/webp" srcset="img/hero.webp" width="1280" height="720">
+    <source media="(max-width: 700px)" type="image/jpeg" srcset="img/hero-mobile.jpg" width="684" height="720">
     <img src="img/hero.jpg" width="1280" height="720" alt="Rectangular inground pool with a timber deck, sun lounges and tropical planting" fetchpriority="high" decoding="async">
   </picture>
   <div class="wrap hero-grid">
